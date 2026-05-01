@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر كناش</title>
+<style>
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+.container {
+    padding: 40px 20px;
+}
+h1 {
+    margin-bottom: 30px;
+}
+.btn {
+    display: block;
+    margin: 15px auto;
+    padding: 15px;
+    width: 80%;
+    max-width: 300px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.tiktok { background: #ff0050; }
+.snap { background: #fffc00; color: black; }
+.whatsapp { background: #25d366; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>متجر كناش</h1>
+
+    <a class="btn tiktok" href="https://tiktok.com/@u.2090">تيك توك</a>
+    <a class="btn snap" href="https://snapchat.com/add/k.nu12">سناب شات</a>
+    <a class="btn whatsapp" href="https://wa.me/966559409295">واتساب</a>
+
+</div>
+
+</body>
+</html>
